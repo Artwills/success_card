@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Success Message</title>
+  <link rel="stylesheet" href="message.css">
+  <link rel="icon" type="image/png" href="circle.png">
+  <link rel="apple-touch-icon" href="circle.png">
+  <script>
+    // Redirect to index on page refresh
+    window.addEventListener('beforeunload', function() {
+      sessionStorage.setItem('redirectToIndex', 'true');
+    });
+    
+    if (sessionStorage.getItem('redirectToIndex')) {
+      sessionStorage.removeItem('redirectToIndex');
+      window.location.href = 'index.html';
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <h1>Wishing You Success,Gadicious✨</h1>
+    
+    <div class="images-column">
+      <img src="2.jpg" class="photo" alt="Her Photo" />
+      
+      <div class="message-section">
+        <p class="message">
+          <span class="message-icon">💝</span>
+          <strong>My dear friend,</strong> as you step into your exams, I want you to go with confidence, knowing how smart, strong, and capable you are.
+        </p>
+        
+        <p class="message">
+          <span class="message-icon">✨</span>
+          Your results will shine as beautifully as your smile.
+        </p>
+        
+        <p class="message">
+          <span class="message-icon">🚪</span>
+          May this season open doors of joy, success, and endless opportunities for you.
+        </p>
+        
+        <p class="message final-message">
+          <span class="message-icon">🌟</span>
+          I'm truly proud of you.
+        </p>
+      </div>
+      
+      <img src="fill.jpg" class="photo" alt="Her Photo" />
+    </div>
+
+    
+  </div>
+
+  <footer class="footer">
+    <p>Powered by <a href="https://wa.me/256706100796" class="brand" target="_blank" rel="noopener">Artwills</a> ✨</p>
+  </footer>
+</body>
+</html>
